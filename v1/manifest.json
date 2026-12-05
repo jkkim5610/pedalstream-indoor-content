@@ -1,1 +1,1 @@
-{"schema":1,"latest":1,"patches":[{"seq":1,"kind":"patch","file":"patches/0001.json","bytes":55698,"sha256":"6ba911496f781963f3a1c13bac09215ce1bee0071eba5aee5b39b392dfdcde83"}]}
+{"schema":1,"latest":2,"patches":[{"seq":1,"kind":"patch","file":"patches/0001.json","bytes":55698,"sha256":"6ba911496f781963f3a1c13bac09215ce1bee0071eba5aee5b39b392dfdcde83"},{"seq":2,"kind":"patch","file":"patches/0002.json","bytes":454244,"sha256":"f49eae8b1c33e37ddc352381d4683f172b89b0935737ba932fdd7e43bbc9717c"}]}
